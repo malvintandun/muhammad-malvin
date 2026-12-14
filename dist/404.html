@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Malvin Tandun</title>
+  <meta name="description" content="Page not found">
+  <script>
+(function () {
+  try {
+    var saved = localStorage.getItem('theme');
+    var preferred = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', saved === 'dark' || saved === 'light' ? saved : preferred);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+</script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-brand" href="./">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span class="brand-name">Malvin Tandun</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link is-active" href="./">Articles</a>
+          <a class="nav-link" href="https://github.com/malvintandun" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            aria-pressed="false"
+            title="Switch between light and dark mode"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="theme-label">Theme</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      
+    <section class="empty-state">
+      <h1>Page not found</h1>
+      <p>The article or page you are looking for does not exist.</p>
+      <p><a class="back-link" href="./">&larr; Return home</a></p>
+    </section>
+  
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>&copy; 2026 Malvin Tandun. Built with plain Markdown.</p>
+        <div class="footer-links">
+          <a href="mailto:malvin.tandun@gmail.com">Email</a>
+          <a href="https://github.com/malvintandun" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="./client.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lorem Ipsum — Typography &amp; Formatting Guide — Malvin Tandun</title>
+  <meta name="description" content="A sample Lorem Ipsum article demonstrating headers, bold, italics, lists, blockquotes, tables, and code blocks in both light and dark modes.">
+  <script>
+(function () {
+  try {
+    var saved = localStorage.getItem('theme');
+    var preferred = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', saved === 'dark' || saved === 'light' ? saved : preferred);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+</script>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-brand" href="../../">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span class="brand-name">Malvin Tandun</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="../../">Articles</a>
+          <a class="nav-link" href="https://github.com/malvintandun" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            aria-pressed="false"
+            title="Switch between light and dark mode"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="theme-label">Theme</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      
+    <article class="article-page">
+      <header class="article-header">
+        <a class="back-link" href="../../">
+          <span aria-hidden="true">&larr;</span> All articles
+        </a>
+        <div class="article-meta">
+          <time datetime="2026-12-14">December 14, 2026</time>
+          <span class="meta-dot" aria-hidden="true">&middot;</span>
+          <span>1 min read</span>
+        </div>
+        <h1 class="article-title">Lorem Ipsum — Typography &amp; Formatting Guide</h1>
+        <p class="article-lede">A sample Lorem Ipsum article demonstrating headers, bold, italics, lists, blockquotes, tables, and code blocks in both light and dark modes.</p>
+        <ul class="card-tags" aria-label="Tags"><li class="card-tag">writing</li><li class="card-tag">typography</li><li class="card-tag">sample</li></ul>
+      </header>
+
+      <div class="prose">
+        <h1 id="heading-level-1-lorem-ipsum-dolor-sit-amet">Heading Level 1: Lorem Ipsum Dolor Sit Amet</h1>
+
+<p>Lorem ipsum dolor sit amet, <strong>consectetur adipiscing elit</strong>, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, <em>quis nostrud exercitation ullamco laboris</em> nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in <strong><em>reprehenderit in voluptate velit</em></strong> esse cillum dolore eu fugiat nulla pariatur, <del>excepteur sint occaecat</del> cupidatat non proident.</p>
+
+<p>You can also include <code>inline code</code> inside a paragraph or link to <a href="https://example.com" target="_blank" rel="noopener noreferrer">an external reference</a> seamlessly.</p>
+
+<h2 id="heading-level-2-blockquotes-lists">Heading Level 2: Blockquotes &amp; Lists</h2>
+
+<blockquote>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.</p>
+
+<blockquote>
+<p>Nested quote: Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.</p>
+</blockquote>
+</blockquote>
+
+<h3 id="heading-level-3-unordered-ordered-lists">Heading Level 3: Unordered &amp; Ordered Lists</h3>
+
+<p>Here is an unordered list with nested items:</p>
+
+<ul>
+<li>Sed ut perspiciatis unde omnis iste natus error
+<ul>
+<li>Nemo enim ipsam voluptatem quia voluptas sit</li>
+<li>Neque porro quisquam est, qui dolorem ipsum</li>
+</ul></li>
+<li>Ut enim ad minima veniam, quis nostrum exercitationem</li>
+</ul>
+
+<p>And an ordered list:</p>
+
+<ol>
+<li>First item: <strong>At vero eos et accusamus</strong></li>
+<li>Second item: <em>Et iusto odio dignissimos ducimus</em></li>
+<li>Third item: <code>Blanditiis praesentium voluptatum</code></li>
+</ol>
+
+<p>Task checklist:</p>
+
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox" disabled checked aria-label="Task item"> Read <code>.md</code> files automatically from <code>articles/</code></li>
+<li class="task-list-item"><input type="checkbox" disabled checked aria-label="Task item"> Render headers, bold, italic, and code formatting</li>
+<li class="task-list-item"><input type="checkbox" disabled aria-label="Task item"> Publish the next real article</li>
+</ul>
+
+<hr>
+
+<h3 id="heading-level-3-code-tables">Heading Level 3: Code &amp; Tables</h3>
+
+<div class="code-block"><div class="code-header"><span class="code-lang">javascript</span><button type="button" class="copy-code-btn" aria-label="Copy code">Copy</button></div><pre><code class="language-javascript">function greet(name) {
+  return `Hello, ${name}! Welcome to the blog.`;
+}
+
+console.log(greet(&#39;Malvin&#39;));</code></pre></div>
+
+<h4 id="heading-level-4-sample-table">Heading Level 4: Sample Table</h4>
+
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align: left">Element</th><th style="text-align: center">Markdown Syntax</th><th style="text-align: right">Rendered Output</th></tr></thead>
+<tbody>
+<tr><td style="text-align: left">Bold</td><td style="text-align: center"><code>**text**</code></td><td style="text-align: right"><strong>text</strong></td></tr>
+<tr><td style="text-align: left">Italic</td><td style="text-align: center"><code>*text*</code></td><td style="text-align: right"><em>text</em></td></tr>
+<tr><td style="text-align: left">Strikethrough</td><td style="text-align: center"><code>~~text~~</code></td><td style="text-align: right"><del>text</del></td></tr>
+<tr><td style="text-align: left">Inline Code</td><td style="text-align: center"><code>`code`</code></td><td style="text-align: right"><code>code</code></td></tr>
+</tbody>
+</table></div>
+      </div>
+
+      <footer class="article-end">
+        <a class="back-link" href="../../">
+          <span aria-hidden="true">&larr;</span> Back to all articles
+        </a>
+      </footer>
+    </article>
+  
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>&copy; 2026 Malvin Tandun. Built with plain Markdown.</p>
+        <div class="footer-links">
+          <a href="mailto:malvin.tandun@gmail.com">Email</a>
+          <a href="https://github.com/malvintandun" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="../../client.js" defer></script>
+</body>
+</html>
