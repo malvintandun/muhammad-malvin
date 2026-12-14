@@ -141,6 +141,8 @@ test('buildSite builds static site with theme toggle and Lorem Ipsum formatting'
     assert.match(loremHtml, /<h2 id="heading-level-2-blockquotes-lists">/);
     assert.match(css, /\[data-theme='dark'\]/);
     assert.match(css, /\[data-theme='light'\]/);
+    assert.match(css, /\.article-card-title a::after/);
+    assert.match(css, /\.article-card \.card-tag/);
     assert.match(js, /localStorage\.setItem\('theme'/);
 
     // Ensure rendered pages remain valid standalone HTML fragments.

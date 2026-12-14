@@ -291,6 +291,7 @@ body {
 }
 
 .article-card {
+  position: relative;
   border: 1px solid var(--border);
   background: var(--bg-elevated);
   border-radius: 0.85rem;
@@ -303,6 +304,11 @@ body {
   border-color: var(--border-strong);
   box-shadow: var(--shadow-md);
   transform: translateY(-1px);
+}
+
+.article-card:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .article-card[hidden] {
@@ -332,8 +338,24 @@ body {
   text-decoration: none;
 }
 
-.article-card-title a:hover {
+.article-card-title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 0.85rem;
+  z-index: 1;
+}
+
+.article-card-title a:focus-visible {
+  outline: none;
+}
+
+.article-card:hover .article-card-title a {
   color: var(--accent);
+}
+
+.article-card:has(.card-tag:hover) .article-card-title a {
+  color: var(--text);
 }
 
 .article-card-summary {
@@ -352,6 +374,12 @@ body {
   gap: 0.4rem;
 }
 
+.article-card .card-tags {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
 .card-tag {
   font-size: 0.78rem;
   font-weight: 500;
@@ -360,6 +388,11 @@ body {
   background: var(--bg-subtle);
   color: var(--text-secondary);
   border: 1px solid var(--border);
+}
+
+.article-card .card-tag {
+  pointer-events: auto;
+  cursor: default;
 }
 
 /* Article page */
