@@ -1,0 +1,14 @@
+{
+  "name": "muhammad-tandun-me",
+  "version": "1.0.0",
+  "description": "Personal website and blog of Malvin Tandun",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.12.0"
+  }
+}
