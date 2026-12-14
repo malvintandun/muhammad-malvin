@@ -31,3 +31,12 @@ If frontmatter is omitted, the title is inferred from the first `# Heading` (or 
   ```sh
   npm test
   ```
+
+## Publishing with GitHub Pages
+
+The workflow in [`.github/workflows/pages.yml`](.github/workflows/pages.yml) automatically tests, builds `dist/`, and deploys to GitHub Pages on every push to `develop` (or `main`).
+
+One-time repository setup on GitHub:
+1. Open your repository **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+

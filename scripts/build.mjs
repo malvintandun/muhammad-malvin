@@ -29,6 +29,7 @@ export async function buildSite(options = {}) {
     fs.copyFile(path.join(srcDir, 'client.js'), path.join(outputDir, 'client.js')),
     fs.writeFile(path.join(outputDir, 'index.html'), renderHomePage(articles), 'utf8'),
     fs.writeFile(path.join(outputDir, '404.html'), renderNotFoundPage(), 'utf8'),
+    fs.writeFile(path.join(outputDir, '.nojekyll'), '', 'utf8'),
   ]);
 
   await Promise.all(

@@ -130,6 +130,9 @@ test('buildSite builds static site with theme toggle and Lorem Ipsum formatting'
     );
     const css = await fs.readFile(path.join(outDir, 'styles.css'), 'utf8');
     const js = await fs.readFile(path.join(outDir, 'client.js'), 'utf8');
+    const nojekyll = await fs.readFile(path.join(outDir, '.nojekyll'), 'utf8');
+
+    assert.equal(nojekyll, '');
 
     assert.match(indexHtml, /id="theme-toggle"/);
     assert.match(indexHtml, /Lorem Ipsum/);
